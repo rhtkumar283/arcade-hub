@@ -1,0 +1,36 @@
+{
+  "name": "@arcade-hub/game-logic",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./wordle": {
+      "types": "./src/wordle/index.ts",
+      "default": "./src/wordle/index.ts"
+    },
+    "./sudoku": {
+      "types": "./src/sudoku/index.ts",
+      "default": "./src/sudoku/index.ts"
+    },
+    "./battleship": {
+      "types": "./src/battleship/index.ts",
+      "default": "./src/battleship/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "@arcade-hub/types": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.3",
+    "vitest": "^1.4.0"
+  }
+}
